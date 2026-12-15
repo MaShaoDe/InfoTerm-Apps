@@ -7,6 +7,12 @@
 #include <ArduinoJson.h>
 #include <TFT_eSPI.h>
 #include "secrets.h"
+#include "pins.h"
+
+// TFT_eSPI bekommt die Pins ueber build_flags, hier wird auf Gleichheit mit pins.h geprueft
+#if TFT_CS != PIN_TFT_CS || TFT_DC != PIN_TFT_DC || TFT_RST != PIN_TFT_RST
+  #error "TFT Pins in platformio.ini stimmen nicht mit pins.h ueberein"
+#endif
 
 TFT_eSPI tft;
 const char* URL =
