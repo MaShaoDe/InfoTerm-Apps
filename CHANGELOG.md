@@ -5,4 +5,6 @@
 
 ## Unreleased
 
+- wetter 0.1.0 (Vorschlag): erste App, Wetter Frauenfeld.
+
 - Repository Grundlagen: README, Regeln, Status, Lizenztext GPL-3.0.

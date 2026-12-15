@@ -3,7 +3,7 @@
 Höchstens 30 Zeilen. Immer überschreiben, nicht anhängen. Erledigtes streichen.
 
 ## Stand
-- Repository angelegt mit README, Regeln, Status. Erste App: Wetter Frauenfeld (eigener PR, Vorschlag).
+- Repository angelegt. Wetter Frauenfeld 0.1.0 (Vorschlag, nicht kompiliert, nicht am Gerät getestet).
 
 ## Offen
 - Wetter App: kompilieren, am Gerät testen, Speicher für HTTPS prüfen.
